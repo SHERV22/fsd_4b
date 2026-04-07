@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: clamp(16px, 3vw, 32px);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background: black;
+    color: #f5f7ff;
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: clamp(1.8rem, 6vw, 2.8rem);
+    line-height: 1.15;
+}
+
+button {
+    width: min(100%, 260px);
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 19px;
+    font-size: clamp(0.95rem, 2.5vw, 1.05rem);
+    font-weight: 700;
+    cursor: pointer;
+    background: #ffce56;
+    color: #222;
+}
+
+#name {
+    margin: 18px auto 8px;
+    max-width: 24ch;
+    font-size: clamp(1.25rem, 4.5vw, 1.7rem);
+}
+
+img {
+    display: block;
+    width: min(100%, 280px);
+    height: auto;
+    margin: 10px auto 0;
+    border-radius: 12px;
+}
+
+#instructions {
+    width: min(100%, 72ch);
+    margin: 18px auto;
+    line-height: 1.6;
+    text-align: left;
+    font-size: clamp(0.95rem, 2.4vw, 1.05rem);
+}
+
+#ingredients {
+    width: min(100%, 460px);
+    margin: 0 auto;
+    padding-left: 20px;
+    text-align: left;
+}
+
+#ingredients li {
+    margin: 6px 0;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 14px;
+    }
+
+    #instructions {
+        text-align: left;
+    }
+
+    #ingredients {
+        font-size: 0.95rem;
+    }
+}
